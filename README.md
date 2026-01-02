@@ -1,6 +1,6 @@
 ## Description
 
-Este es un BFF cuya idea es asistir en la ejecucion de LLMs instalados en ollama.
+A vision module that uses gemini2.5-flash to generate an image description for an LLM, based on a base64 image input
 
 ## Installation
 
